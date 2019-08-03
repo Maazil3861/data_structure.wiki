@@ -1,0 +1,32 @@
+# Bubble sort    
+`Sorting` : The Sorting means arrange the number in a particular order such as ascending order and descending order.  
+`Technique`: To compare pair of adjacent number . if adjacent number in wrong order then swap number.If you apply this technique for first time and the all number is nor sorted then again compare the first number to second number if they wrong order then swap the number.Every time you place the one number to their position means in ascending order the big number gone to end position.      
+   
+  
+for example: 5 4 3 2 1    
+step 1 :   
+4 5 3 2 1   
+4 3 5 2 1   
+4 3 2 5 1  
+4 3 2 1 5    
+step 2 :   
+3 4 2 1 5   
+3 2 4 1 5   
+3 2 1 4 5   
+step 3 :   
+2 3 1 4 5   
+2 1 3 4 5   
+step 4 :   
+1 2 3 4 5   
+You have total 5 numbers.   
+for first step you compare 5 with 4, 5 with 3, 5 with 2, 5 with  1 and then the 5 is last number .           
+for second step you compare 4 with 3, 4 with 2, 4 with 1 and 4 is in second last position.    
+for third step you compare 3 with 2, 3 with 1 and 3 is in third last position.  
+for fourth step you compare 2 with 1 and 2 is in second position.   
+   
+  
+For first loop initialization and condition is index=0 and number<-1.Because in last step the second number is in right place there for the first number is not compare by second number. There for condition start form zero and number is stop -1 time.  
+    
+   
+For second loop sequence=0 and sequence<number-1-index. Because every for loop completion find one number in right place and it is increase +1 for every completion of for loop . Then use sequence<number-1-index 
+
