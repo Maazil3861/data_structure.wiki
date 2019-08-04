@@ -25,8 +25,7 @@ for third iteration you compare 3 with 2, 3 with 1 and 3 is in third last positi
 for fourth iteration you compare 2 with 1 and 2 is in second position.   
    
   
-For first loop initialization and condition is index=0 and number<-1.Because in last step the second number is in right place there for the first number is not compare by second number. There for condition start form zero and number is stop -1 time.  
-    
+For first loop initialization and condition is index=0 and number<-1.Example 1,2,3,4,5 I  compare first number to second number,second number compare with third number, third number compare with fourth number,fourth number compare with fifth number. There for total comparison is number-1.    
    
-For second loop sequence=0 and sequence<number-1-index. Because every for loop completion find one number in right place and it is increase +1 for every completion of for loop . Then use sequence<number-1-index 
+For second loop sequence=0 and sequence<number-1-index. Because every iteration find one number in right place in ascending order there for right number in ascending order it's increase by +1 time for each iteration and the for loop increase also increase +1 time for every iteration.
 
